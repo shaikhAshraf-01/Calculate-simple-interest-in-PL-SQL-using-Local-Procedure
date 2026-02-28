@@ -1,0 +1,26 @@
+DECLARE
+  Principle_amt number := 10000;
+  Rate_of_interest number := 5;
+  Time_period number:=2;
+  simple_interest number;
+  total_amt number;
+ 
+Procedure swap(Principle_amt in out number,Rate_of_interest in out number, Time_period in out number, simple_interest in out number, total_amt in out number)
+as
+begin
+ simple_interest:=(Principle_amt*Rate_of_interest*Time_period)/100;
+ total_amt:=simple_interest+Principle_amt;
+END;
+
+begin
+swap(Principle_amt,Rate_of_interest,Time_period,simple_interest,total_amt);
+dbms_output.put_line(Principle_amt);
+dbms_output.put_line(Rate_of_interest);
+dbms_output.put_line(Time_period);
+dbms_output.put_line(simple_interest);
+dbms_output.put_line(total_amt);
+
+
+
+end;
+/
